@@ -6,7 +6,7 @@
   "id": "did:web:mijan32.github.io:DID:dev1",
   "verificationMethod": [
     {
-      "publicKeyMultibase": "z6Mkvi5MxSYr8kZZd5bUng5zQPNFUnWNDt77FVaBhPKp96tz",
+      "publicKeyMultibase": "z6MkmB5mLbW8XTZb7dFXDc4eCxakETqJHHu6yQkbwpP3S6QA",
       "controller": "did:web:mijan32.github.io:DID:dev1",
       "id": "did:web:mijan32.github.io:DID:dev1#U5nk097W-41A0mvrR-7rD6Kyv5Z-Ciu8n_DuilhfGP4",
       "type": "Ed25519VerificationKey2020",
